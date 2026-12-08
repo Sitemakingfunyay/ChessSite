@@ -52,7 +52,7 @@ const socialLinks = [
 { name: "GitHub", icon: <Github size={20} />, link: "https://github.com/itxnargis" },
 { name: "Twitter", icon: <Twitter size={20} />, link: "https://twitter.com/81283nargis" },
 { name: "LinkedIn", icon: <Linkedin size={20} />, link: "https://www.linkedin.com/in/nargis-khatun-4008ab2a9/" },
-{ name: "YouTube", icon: <Youtube size={20} />, link: "https://youtube.com" },
+{ name: "YouTube", icon: <Youtube size={20} />, link: "https://www.youtube.com/@HenrySquadofficial" },
 ]
 
 const handleEmailSubmit = async (e) => {
