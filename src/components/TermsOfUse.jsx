@@ -87,13 +87,13 @@ export default function TermsAndConditions() {
               <p className="mb-3">
                 To access certain features of our Service, you may be required to register for an account. When registering, you agree to:
               </p>
-              <ul className="list-disc pl-5 space-y-2">
+              <ul className="list-disc pl-6 space-y-2">
                 <li>Provide accurate, current, and complete information</li>
                 <li>Maintain and promptly update your account information</li>
                 <li>Keep your password secure and confidential</li>
                 <li>Be responsible for all activities that occur under your account</li>
                 <li>Notify us immediately of any unauthorized use of your account</li>
-                <li>If you bully any of the owners friends we will terminate/suspend your accounts </li>
+                <li>If you bully any of the owners friends we will terminate/suspend your accounts</li>
               </ul>
               <p className="mt-3">
                 We reserve the right to suspend or terminate accounts that violate these Terms or for any other reason at our sole discretion.
@@ -115,6 +115,7 @@ export default function TermsAndConditions() {
                 <li>Post or transmit harmful or malicious code</li>
                 <li>Impersonate any person or entity</li>
                 <li>Collect or store personal data about other users without consent</li>
+                <li>Not bully Any of owners friends</li>
               </ul>
             </section>
 
