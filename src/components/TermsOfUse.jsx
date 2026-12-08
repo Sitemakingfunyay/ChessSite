@@ -61,7 +61,7 @@ export default function TermsAndConditions() {
           </h1>
           
           <div className="text-gray-200 space-y-6">
-            <p className="text-sm text-gray-400">Last Updated: April 27, 2025</p>
+            <p className="text-sm text-gray-400">Last Updated: December 7, 2026</p>
             
             <section>
               <h2 className="text-xl sm:text-2xl font-semibold text-blue-400 mb-3">Acceptance of Terms</h2>
@@ -93,6 +93,7 @@ export default function TermsAndConditions() {
                 <li>Keep your password secure and confidential</li>
                 <li>Be responsible for all activities that occur under your account</li>
                 <li>Notify us immediately of any unauthorized use of your account</li>
+                <li>If you bully any of the owners friends we will terminate/suspend your accounts </li>
               </ul>
               <p className="mt-3">
                 We reserve the right to suspend or terminate accounts that violate these Terms or for any other reason at our sole discretion.
