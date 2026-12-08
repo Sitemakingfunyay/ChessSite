@@ -61,7 +61,7 @@ export default function TermsAndConditions() {
           </h1>
           
           <div className="text-gray-200 space-y-6">
-            <p className="text-sm text-gray-400">Last Updated: December 7, 2026</p>
+            <p className="text-sm text-gray-400">Last Updated: December 8, 2026</p>
             
             <section>
               <h2 className="text-xl sm:text-2xl font-semibold text-blue-400 mb-3">Acceptance of Terms</h2>
@@ -93,7 +93,7 @@ export default function TermsAndConditions() {
                 <li>Keep your password secure and confidential</li>
                 <li>Be responsible for all activities that occur under your account</li>
                 <li>Notify us immediately of any unauthorized use of your account</li>
-                <li>If you bully any of the owners friends we will terminate/suspend your accounts</li>
+                <li>Treat other users respectfully and follow the Anti-Bullying and Harassment policy below</li>
               </ul>
               <p className="mt-3">
                 We reserve the right to suspend or terminate accounts that violate these Terms or for any other reason at our sole discretion.
@@ -111,12 +111,31 @@ export default function TermsAndConditions() {
                 <li>Attempt to gain unauthorized access to any part of the Service</li>
                 <li>Interfere with or disrupt the Service or servers</li>
                 <li>Use cheating tools, bots, or automation software</li>
-                <li>Harass, abuse, or harm other users</li>
+                <li>Harass, bully, threaten, abuse, or otherwise harm any user</li>
                 <li>Post or transmit harmful or malicious code</li>
                 <li>Impersonate any person or entity</li>
                 <li>Collect or store personal data about other users without consent</li>
-                <li>Not bully Any of owners friends</li>
               </ul>
+            </section>
+
+            <section>
+              <h2 className="text-xl sm:text-2xl font-semibold text-blue-400 mb-3">Anti-Bullying and Harassment</h2>
+              <p className="mb-3">
+                Chess Master is intended to be a welcoming place to play and connect. We do not tolerate cyberbullying or harassment. This rule applies to everyone using the Service, including friends, and applies during games and anywhere else our Service is used.
+              </p>
+              <p className="mb-3">
+                You may not use the Service to target, intimidate, humiliate, threaten, or repeatedly bother another person. This includes, for example:
+              </p>
+              <ul className="list-disc pl-5 space-y-2">
+                <li>Insults, slurs, discriminatory remarks, or abusive messages</li>
+                <li>Repeated unwanted messages, game invitations, or attempts to contact someone after they ask you to stop</li>
+                <li>Threats, encouraging violence or self-harm, or trying to make someone feel unsafe</li>
+                <li>Sharing or threatening to share another person's private information, images, or account details without permission</li>
+                <li>Creating accounts or using games to evade someone’s request to be left alone or to continue targeting them</li>
+              </ul>
+              <p className="mt-3">
+                If you experience or witness bullying, do not retaliate. Stop engaging if you can, keep relevant evidence, and tell a trusted adult if you need help. You may contact us using the contact information in these Terms. We may review reports and take action, including removing content or restricting, suspending, or terminating accounts. The action will depend on the circumstances and severity of the behavior.
+              </p>
             </section>
 
             <section>
@@ -137,7 +156,7 @@ export default function TermsAndConditions() {
               <p className="mb-3">
                 By submitting content to our Service (such as profile information or messages), you:
               </p>
-              <ul className="list-disc pl-5 space-y-2">
+              <ul className="list-disc pl-6 space-y-2">
                 <li>Grant us a worldwide, non-exclusive, royalty-free license to use, reproduce, modify, and display your content</li>
                 <li>Represent that you own or have the necessary rights to such content</li>
                 <li>Acknowledge that we have the right to remove any content that violates these Terms</li>
